@@ -1,0 +1,101 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "subject": [
+    {
+      "name": "https://github.com/100048777766367/retina",
+      "digest": {
+        "gitCommit": "19c15bafb3016972290d95d7175bb3370883f38e",
+        "merkleRootSha256": "a3e9ad13eca060a26beb8004f0a79d17f603780f94a1ea61fa12fd8ef6852d71"
+      }
+    }
+  ],
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://bodhi.network/factory/seal/v2",
+      "externalParameters": {
+        "target_repo": "retina",
+        "owner": "100048777766367"
+      }
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://github.com/100048777766367/seal"
+      },
+      "metadata": {
+        "epoch": 1,
+        "finishedOn": "2026-12-29T01:00:40Z",
+        "quantumCid": "a5fa0212ab64ac6ada59400694073b5544872ac00dbd55337da81c700a6fe2466de04d17f93a3d38a718f86a6d20af8a2c3c214592a0ddf262a65e5a114cd198"
+      },
+      "fileCount": 13,
+      "totalBytes": 13275
+    }
+  },
+  "files_manifest": [
+    {
+      "path": ".github/dependabot.yml",
+      "sha256": "67fe1bb9a8e28b45ed5c75c05001bf70bc9e995c75f925a2d9ca641a868e963f",
+      "bytes": 758
+    },
+    {
+      "path": ".github/workflows/retina_lifecycle.yml",
+      "sha256": "26a322eb108f1502795e0ca8fa85fc2186e95a10779587c8ea939c8d7cd63435",
+      "bytes": 2018
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "43bafc0027107ec1c93213c025cd330c0b01d90335c5610eb3bb9ef0c6b0c54b",
+      "bytes": 199
+    },
+    {
+      "path": "README.md",
+      "sha256": "e44768d8d2cc50cff0bb2f9122e51d73dffd1dfba82ea2c4a298b1f27c9ce79c",
+      "bytes": 8
+    },
+    {
+      "path": "cells/conv_cell.py",
+      "sha256": "1b28390cc3dcf063d12b4221eb5ff324793631df8ac54582abca9e405e77aaca",
+      "bytes": 1975
+    },
+    {
+      "path": "receptors/cascade_receptor.py",
+      "sha256": "9a0ea1a75755775ef575175ac84e49c132967c018f8071a0450d4426756ae4c2",
+      "bytes": 1053
+    },
+    {
+      "path": "receptors/contract_receptor.py",
+      "sha256": "2743f768bbdce0bec3475948bfb6c717c34127975e18076e3b285e8d0e401a10",
+      "bytes": 1242
+    },
+    {
+      "path": "receptors/mesh_receptor.py",
+      "sha256": "285fc11a578eb8eeb97a5cecb905b8ba5f2e26196187928bee572d99b8434b17",
+      "bytes": 3002
+    },
+    {
+      "path": "retina_engine.py",
+      "sha256": "bc67ee50ebb3cc24dab009afecdde4e93f980db12c01394be02e50eab5ade919",
+      "bytes": 2523
+    },
+    {
+      "path": "synapse_forward.json",
+      "sha256": "50ea739b2973fdd55ba85ab2c341da4a5235ca489b534cdd7cacb36f87f59353",
+      "bytes": 110
+    },
+    {
+      "path": "synapses/.gitkeep",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "path": "synapses/k_horiz.json",
+      "sha256": "29a468f60dea00164dab78087e2cba30cf307e1d65e61f3a6eccf871f1fd082f",
+      "bytes": 192
+    },
+    {
+      "path": "synapses/k_vert.json",
+      "sha256": "c413a7f528b750512963340510c5f64b6e7cf2f326c565379f6144deb05f9c6d",
+      "bytes": 194
+    }
+  ]
+}
