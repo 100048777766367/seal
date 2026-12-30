@@ -5,8 +5,8 @@
     {
       "name": "https://github.com/100048777766367/retina",
       "digest": {
-        "gitCommit": "72333bde9281a9e01567f78b1c64eaf0d5fc4e33",
-        "merkleRootSha256": "e7c868c3361d5d54442d35bea7f7461f4e73569237e4ffca9b84db2bb4f4d04e"
+        "gitCommit": "46229502e785aff889aba4899fce8213afd5a324",
+        "merkleRootSha256": "e8a9ce0ee90fcbf5e70627941d91dd93a982de6be2150f3afc68471be67036da"
       }
     }
   ],
@@ -23,9 +23,9 @@
         "id": "https://github.com/100048777766367/seal"
       },
       "metadata": {
-        "epoch": 4,
-        "finishedOn": "2026-12-30T06:50:50Z",
-        "quantumCid": "3fd4c434550edbb186d0ed67fc890dcf5cfacb2fb058af1c4409b36c1a35001079a5b6c395948aa27f9fd86f61da87053b527b7bc9e9479fd36c97b0a1f3c9f4"
+        "epoch": 5,
+        "finishedOn": "2026-12-30T16:17:57Z",
+        "quantumCid": "39cb53861db50a3eaff5bd1abf9130749c00ad6df8629d2b550b69abe6e118ff105a132958af123b0e62af8cb93834daf5240a7e838e142fb913862f252a0135"
       },
       "fileCount": 13,
       "totalBytes": 13275
@@ -79,7 +79,7 @@
     },
     {
       "path": "synapse_forward.json",
-      "sha256": "7c6f873046f8bd173d2ea4e648fe090da8639e53b92ac46478a6d59a0ae958b9",
+      "sha256": "8e9aacc530fa6d1bfda0ae4577ca793b1b83a956b14c110461a6110c2ec4957e",
       "bytes": 110
     },
     {
