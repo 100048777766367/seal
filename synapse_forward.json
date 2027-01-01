@@ -1,10 +1,10 @@
 {
     "contract": "bodhi.seal.v2",
     "identity": "100048777766367/seal",
-    "epoch": 10,
-    "timestamp": 1798808255,
+    "epoch": 11,
+    "timestamp": 1798842061,
     "target_repo": "retina",
-    "merkle_root_sha256": "fac55cddb5f21976af80e83e575bf6a9a3963600447a672d513bcd7320a44103",
+    "merkle_root_sha256": "c86ba6387cce7f5a1a2700504cd44ef1862bf0cbe27a9fb94cc1f407464f9d87",
     "file_count": 13,
-    "cid": "18d3bba5a9f2b1dfb4254bac937ca79a82c4b212d16079516439bcb10c8f4ae53898660a015fa914b68f78bdae2e0d38ba9272d9f3e3223a763c86ebee9e94e9"
+    "cid": "b7e4ea524a4193d3874a0a71e5cf7a2a3945b2bbb4ae6a61fcf520e64dbbe38146c9f0ec765d1fdceaef2bc5f331763d5d5e7e30e4053292ef55fd09cf3429dc"
 }
